@@ -21,10 +21,10 @@ jobs:
         run: pip install reportlab pillow pyinstaller
 
       - name: Build Windows executable
-        run: pyinstaller --onefile --windowed --hidden-import reportlab RampBuilder_v10_3.py
+        run: pyinstaller --onefile --windowed --hidden-import reportlab RampBuilder_v10_4.py
 
       - name: Upload EXE artifact
         uses: actions/upload-artifact@v4
         with:
           name: RampBuilder-Windows-exe
-          path: dist/RampBuilder_v10_3.exe
+          path: dist/RampBuilder_v10_4.exe
